@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Sürpriz!</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="giris-sayfasi" class="ekran">
+        <div class="icerik">
+            <h1>Sana bir sürprizim var! 🤫</h1>
+            <p>Görmeye hazır mısın?</p>
+            <button onclick="surpriziBaslat()">Hadi Öğrenelim 🚀</button>
+        </div>
+    </div>
+
+    <div id="kutlama-sayfasi" class="ekran gizli">
+        <!-- Balonlar -->
+        <div class="balon b1"></div>
+        <div class="balon b2"></div>
+        <div class="balon b3"></div>
+        <div class="balon b4"></div>
+        <div class="balon b5"></div>
+        <div class="balon b6"></div>
+        <div class="balon b7"></div>
+
+        <div class="icerik">
+            <h1 class="baslik-efekt">İYİ Kİ DOĞDUN! 🎂</h1>
+            <p class="mesaj">
+                Hayatın sana en güzel sürprizleri getirsin.<br>
+                Her yeni yaşın, sağlık, mutluluk ve başarıyla dolsun.<br>
+                Sevgiyle, neşeyle ve kahkahayla geçen bir yıl seni bekliyor! ❤️
+            </p>
+            <button class="geri-btn" onclick="geriDon()">Başa Dön 🔄</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
